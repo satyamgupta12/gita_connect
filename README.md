@@ -46,5 +46,3 @@ See the [Flutter documentation](https://docs.flutter.dev/) and [Firebase setup g
 
 - Original repository: [mohansai1997/gita_connect](https://github.com/mohansai1997/gita_connect)
 - Portfolio fork and admin panel contributor: [Satyam Gupta](https://github.com/satyamgupta12)
-
-This README documents my individual contributions to the collaborative project. It does not change the original project's ownership or licensing.
